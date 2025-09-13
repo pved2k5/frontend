@@ -1,0 +1,13 @@
+# Environment
+.env
+
+# Dependencies
+/node_modules/
+
+# Build outputs
+/.next/
+/dist/
+
+# Optional: ignore lock file if not needed
+# package-lock.json
+

@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "moduleResolution": "node",
+    "noEmit": false,
+  },
+  "include": ["server.ts", "server-register.ts", "src/server/**/*.ts", "src/server/**/*.tsx"],
+  "exclude": ["node_modules", ".next", "pages", "app", "components"]
+}

@@ -1,0 +1,61 @@
+.flipCards {
+  padding: 2rem;
+  background: #f0f4f8;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease-in-out;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.image {
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  padding: 1rem;
+
+  h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    color: #002b5c;
+  }
+
+  .subheader {
+    font-size: 0.95rem;
+    color: #444;
+  }
+
+  .cta {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #0070f3;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+
+    &:hover {
+      background-color: #0059c1;
+    }
+  }
+}
